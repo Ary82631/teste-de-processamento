@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/8463734.ico" type="image/x-icon">
+    <title>Teste de processamento</title>
+</head>
+<body>
+    <h1>Teste de processamento</h1>
+
+    <p>Olá, bem-vind@ ao nosso site! Aqui, podes testar o poder de processamento do teu computador. Também consegues verificar quanto tempo o computador demorou para processar o que pediste. Escolhe quantos números, n, gostarias de processar (10, 100, 1000, 10 000, 100 000, 1 000 000). Para o fatorial (!), podes escolher qualquer</p>
+
+    <p style="text-align: left;">Valor de n</p>
+    <select name="sizeSelect" id="sizeSelect">
+        <option value="10">10</option>
+        <option value="100">100</option>
+        <option value="1000">1000</option>
+        <option value="10000">10 000</option>
+        <option value="100000">100 000</option>
+        <option value="1000000">1 000 000</option>
+    </select>
+
+   <table>
+    <tr>
+        <th>
+            <form>
+                <p>Primeiros n números naturais</p>
+                <button type="button" id="btnNaturais">Gerar</button>
+            </form>
+        </th>
+
+        <th>
+            <form>
+                <p>Primeiros n números pares</p>
+                <button type="button" id="btnPares">Gerar</button>
+            </form>
+        </th>
+    </tr>
+
+    <tr>
+        <th>
+            <form>
+                <p>Primeiros n números ímpares</p>
+                <button type="button" id="btnImpares">Gerar</button>
+            </form>
+        </th>
+
+        <th>
+            <form>
+                <p>Primeiros n múltiplos de 3</p>
+                <button type="button" id="btnMult3">Gerar</button>
+            </form>
+        </th>
+    </tr>
+
+    <tr>
+        <th>
+            <form>
+                <p>Divisores de 12</p>
+                <button type="button" id="btnDiv12">Gerar</button>
+            </form>
+        </th>
+
+        <th>
+            <form>
+                <p>Fatorial de um número</p>
+                <input id="factInput" type="number" min="0">
+                <button type="button" id="btnFatorial">Calcular</button>
+            </form>
+        </th>
+    </tr>
+</table>
+
+<br>
+
+<button id="btnTestes">Testar tempos com n selecionado</button>
+
+<hr>
+
+<h2>Resultados</h2>
+<div id="results"></div>
+
+<h2>Histórico de ações</h2>
+<ul id="history"></ul>
+
+<h2>FAQ's</h2>
+<p style="text-align: left; text-decoration: underline;">Qual foi o máximo que é possível computar com sucesso?
+<p style="text-align: left;">Depende do computador. Computadores mais potentes conseguem processar números maiores em menos tempo. Experimenta e descobre o limite do teu!</p>
+<p style="text-align: left; text-decoration: underline;">Qual foi o maior número fatorial que o Java Script conseguiu calcular com sucesso?</p>
+<p style="text-align: left;">O Java Script consegue calcular fatoriais de números até cerca de 150 000!. No entanto, o tempo de cálculo aumenta significativamente à medida que o número aumenta.</p>
+<p style="text-align: left; text-decoration: underline;">Quais as razões para não computar números maiores?</p>
+<p style="text-align: left;">Existem várias razões pelas quais o Java Script pode não conseguir calcular números fatoriais maiores. Uma das principais razões é a limitação de memória do ambiente de execução. Fatoriais crescem muito rapidamente, e calcular fatoriais de números grandes pode exigir uma quantidade significativa de memória. Além disso, o tempo de processamento necessário para calcular fatoriais grandes pode ser proibitivo, levando a tempos de espera longos ou até mesmo a falhas na execução do código.</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
